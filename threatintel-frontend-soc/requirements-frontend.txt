@@ -1,0 +1,20 @@
+# Frontend Requirements (Node.js)
+
+# Install Node.js (LTS) first:
+# https://nodejs.org/
+
+# Then install dependencies:
+# npm install
+
+# Dependencies (from package.json)
+react
+react-dom
+react-router-dom
+axios
+recharts
+
+# Dev Dependencies
+vite
+tailwindcss
+postcss
+autoprefixer

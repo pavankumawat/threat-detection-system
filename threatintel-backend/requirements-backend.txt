@@ -1,0 +1,8 @@
+# Backend Requirements (Python)
+
+fastapi
+uvicorn
+pymongo
+python-dotenv
+apscheduler
+stix2
